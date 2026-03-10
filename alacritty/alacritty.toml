@@ -1,0 +1,22 @@
+[general]
+import = ["~/.cache/wal/colors-alacritty.toml"]
+
+[font]
+size = 11.0
+
+[font.normal]
+family = "Noto Sans Mono"
+
+[window]
+padding.x = 10
+padding.y = 10
+opacity = 0.6
+
+
+
+[colors]
+# Default colors
+[colors.primary]
+background = "#e0f0ff"  # Light, semi-transparent friendly blue-white
+foreground = "#023b77"  # Deep navy for excellent contrast
+
